@@ -5,7 +5,7 @@ Enquanto o state de um componente diz sobre aquele específico escopo, há casos
 
 O Redux resolve esse problema utilizando estados globais: actions que serão disparadas, reducers que irão modificar o estado conforme necessário e stores para gerenciar tudo isso.
 
-![redux](/uploads/44d3e9248dec56a31994b5def50632ae/redux.png)
+![redux](https://miro.medium.com/max/919/1*BcmtHcMHN6PT7IniIWniHg.png)
 
 Para realizar tal fluxo, o Redux depende de 4 partes:
 
